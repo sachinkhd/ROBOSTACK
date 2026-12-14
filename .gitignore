@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+
+# Environments
+.venv/
+env/
+venv/
+
+# Training outputs & checkpoints
+outputs/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Caches & IDE
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
